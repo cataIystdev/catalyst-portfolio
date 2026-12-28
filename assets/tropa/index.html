@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a2e57">
+<meta name="description" content="Портфолио. Концепция тура выходного дня по зимнему Кавказу с интерактивным планом поездки.">
+<title>Тропа • Выше облаков</title>
+<link rel="icon" href="icons/mountains-bold.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<a href="#program" class="skip">К программе</a>
+<main>
+<section class="hero" aria-labelledby="headline" id="start">
+  <img class="land" src="../summit.webp" width="1860" height="846" fetchpriority="high" alt="Путешественник в оранжевой куртке поднимается по снежному гребню">
+  <div class="wrap cover">
+    <header>
+      <a class="word" href="#start" aria-label="Тропа, к началу"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M160,80a32,32,0,1,0-32-32A32,32,0,0,0,160,80Zm0-40a8,8,0,1,1-8,8A8,8,0,0,1,160,40Zm94.32,153.88L199.76,101.8A19.85,19.85,0,0,0,182.55,92h0a19.83,19.83,0,0,0-17.2,9.8l-18.7,31.55-37.42-63.5a20,20,0,0,0-34.46,0L1.66,193.91A12,12,0,0,0,12,212H244a12,12,0,0,0,10.32-18.12ZM92,87.87,108.57,116H75.43ZM33,188l28.28-48h61.44L151,188Zm145.86,0L160.56,157l22-37.1L222.94,188Z"/></svg>Тропа</a>
+      <button class="top-action" data-plan aria-haspopup="dialog" aria-controls="plan">Выбрать даты <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,28H188V24a12,12,0,0,0-24,0v4H92V24a12,12,0,0,0-24,0v4H48A20,20,0,0,0,28,48V208a20,20,0,0,0,20,20H208a20,20,0,0,0,20-20V48A20,20,0,0,0,208,28ZM68,52a12,12,0,0,0,24,0h72a12,12,0,0,0,24,0h16V76H52V52ZM52,204V100H204V204Z"/></svg></button>
+      <button class="menu" aria-label="Открыть меню" aria-expanded="false" aria-controls="links"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128ZM40,76H216a12,12,0,0,0,0-24H40a12,12,0,0,0,0,24ZM216,180H40a12,12,0,0,0,0,24H216a12,12,0,0,0,0-24Z"/></svg><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z"/></svg></button>
+      <nav id="links" aria-label="О туре"><a href="#program">Маршрут</a><a href="#price">Что входит</a><a href="#faq">Вопросы</a></nav>
+    </header>
+    <div class="story">
+      <p class="area">Красная Поляна <span aria-hidden="true">/</span> Январь 2027</p>
+      <h1 id="headline">Выше<br>облаков</h1>
+      <p class="intro">Три дня в горах Кавказа. Снегоступы, тишина пихтового леса и рассвет на&nbsp;хребте.</p>
+      <a class="primary" href="#program">Смотреть маршрут <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208.49,152.49l-72,72a12,12,0,0,1-17,0l-72-72a12,12,0,0,1,17-17L116,187V40a12,12,0,0,1,24,0V187l51.51-51.52a12,12,0,0,1,17,17Z"/></svg></a>
+    </div>
+    <div class="facts">
+      <dl>
+        <div><dt>Длительность</dt><dd>3 дня, 2 ночи</dd></div>
+        <div><dt>Группа</dt><dd>До 8 человек</dd></div>
+        <div><dt>Проживание</dt><dd>Дом в горах</dd></div>
+      </dl>
+      <button data-plan aria-haspopup="dialog" aria-controls="plan" class="from" data-price="28500"><span>Стоимость на одного</span><strong>28 500 ₽ <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></strong></button>
+    </div>
+  </div>
+</section>
+<section class="wrap block" id="program" tabindex="-1" aria-labelledby="program-title">
+  <div><h2 id="program-title">Маршрут</h2><p>Две ночи живём в одном доме. В горы берём только небольшой рюкзак с вещами на день.</p></div>
+  <div class="days">
+    <details name="days" open><summary><time datetime="2027-01-08">08 января</time><span>Знакомство с долиной</span> <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228,128a12,12,0,0,1-12,12H140v76a12,12,0,0,1-24,0V140H40a12,12,0,0,1,0-24h76V40a12,12,0,0,1,24,0v76h76A12,12,0,0,1,228,128Z"/></svg></summary><p>Встречаемся в посёлке и заселяемся. После обеда примеряем снегоступы, гуляем по лесу и возвращаемся к общему ужину у камина.</p></details>
+    <details name="days"><summary><time datetime="2027-01-09">09 января</time><span>День на хребте</span> <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228,128a12,12,0,0,1-12,12H140v76a12,12,0,0,1-24,0V140H40a12,12,0,0,1,0-24h76V40a12,12,0,0,1,24,0v76h76A12,12,0,0,1,228,128Z"/></svg></summary><p>Выходим с гидом до рассвета, чтобы поймать первые лучи на склоне. Устраиваем долгий привал с горячим чаем, вечером возвращаемся в дом.</p></details>
+    <details name="days"><summary><time datetime="2027-01-10">10 января</time><span>Тропа вдоль реки</span> <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228,128a12,12,0,0,1-12,12H140v76a12,12,0,0,1-24,0V140H40a12,12,0,0,1,0-24h76V40a12,12,0,0,1,24,0v76h76A12,12,0,0,1,228,128Z"/></svg></summary><p>Завтракаем на веранде с видом на горы. Идём к реке, собираем вещи и после обеда уезжаем в посёлок.</p></details>
+  </div>
+</section>
+<section id="price" tabindex="-1" aria-labelledby="price-title">
+ <div class="wrap block">
+  <div><h2 id="price-title">Что входит</h2><p>28 500 ₽ с человека. Стоимость одинакова для всех январских выездов.</p></div>
+  <div class="includes">
+    <p><strong>Включено в стоимость</strong><span>Две ночи в горном доме, завтраки и ужины, обеды на маршруте, аренда снегоступов и работа гида.</span></p>
+    <p><strong>Оплачивается отдельно</strong><span>Дорога до Красной Поляны и обратно, страховка и личные покупки.</span></p>
+    <button class="primary" data-plan aria-haspopup="dialog" aria-controls="plan">Выбрать даты <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,28H188V24a12,12,0,0,0-24,0v4H92V24a12,12,0,0,0-24,0v4H48A20,20,0,0,0,28,48V208a20,20,0,0,0,20,20H208a20,20,0,0,0,20-20V48A20,20,0,0,0,208,28ZM68,52a12,12,0,0,0,24,0h72a12,12,0,0,0,24,0h16V76H52V52ZM52,204V100H204V204Z"/></svg></button>
+  </div>
+ </div>
+</section>
+<section class="wrap block" id="faq" tabindex="-1" aria-labelledby="faq-title">
+  <h2 id="faq-title">Вопросы</h2>
+  <div class="questions">
+    <details><summary>Можно приехать одному? <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228,128a12,12,0,0,1-12,12H140v76a12,12,0,0,1-24,0V140H40a12,12,0,0,1,0-24h76V40a12,12,0,0,1,24,0v76h76A12,12,0,0,1,228,128Z"/></svg></summary><p>Да, в группе до восьми участников. В доме предусмотрены комнаты на двоих.</p></details>
+    <details><summary>Как выбрать выходные? <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228,128a12,12,0,0,1-12,12H140v76a12,12,0,0,1-24,0V140H40a12,12,0,0,1,0-24h76V40a12,12,0,0,1,24,0v76h76A12,12,0,0,1,228,128Z"/></svg></summary><p>В окне выбора дат укажите выезд и число участников. Даты в программе обновятся, а план вместе с итоговой суммой можно скачать.</p></details>
+    <details><summary>Как забронировать место? <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228,128a12,12,0,0,1-12,12H140v76a12,12,0,0,1-24,0V140H40a12,12,0,0,1,0-24h76V40a12,12,0,0,1,24,0v76h76A12,12,0,0,1,228,128Z"/></svg></summary><p>Это демонстрация сайта. Все даты, условия и маршрут вымышлены. Функции бронирования и оплаты отключены.</p></details>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><a class="word" href="#start"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M160,80a32,32,0,1,0-32-32A32,32,0,0,0,160,80Zm0-40a8,8,0,1,1-8,8A8,8,0,0,1,160,40Zm94.32,153.88L199.76,101.8A19.85,19.85,0,0,0,182.55,92h0a19.83,19.83,0,0,0-17.2,9.8l-18.7,31.55-37.42-63.5a20,20,0,0,0-34.46,0L1.66,193.91A12,12,0,0,0,12,212H244a12,12,0,0,0,10.32-18.12ZM92,87.87,108.57,116H75.43ZM33,188l28.28-48h61.44L151,188Zm145.86,0L160.56,157l22-37.1L222.94,188Z"/></svg>Тропа</a><p>Демо сайта. Вымышленный тур, без записи и оплаты.</p></div></footer>
+<dialog id="plan" aria-labelledby="plan-title" aria-describedby="disclaimer">
+  <div class="head"><h2 id="plan-title">План поездки</h2><button class="close" aria-label="Закрыть"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z"/></svg></button></div>
+  <p id="disclaimer">Демо тура. Даты и цены вымышлены, места не бронируются.</p>
+  <fieldset>
+    <legend>Даты в январе 2027</legend>
+    <label><input type="radio" name="date" value="8" checked>8–10 января</label>
+    <label><input type="radio" name="date" value="15">15–17 января</label>
+    <label><input type="radio" name="date" value="22">22–24 января</label>
+  </fieldset>
+  <div class="guests"><strong id="guests-label">Участники</strong><div><button id="minus" aria-label="Убрать участника" disabled><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128Z"/></svg></button><output id="count" data-capacity="8" aria-labelledby="guests-label">1</output><button id="plus" aria-label="Добавить участника"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228,128a12,12,0,0,1-12,12H140v76a12,12,0,0,1-24,0V140H40a12,12,0,0,1,0-24h76V40a12,12,0,0,1,24,0v76h76A12,12,0,0,1,228,128Z"/></svg></button></div></div>
+  <div class="value"><span id="total-label">Итого за поездку</span><output id="total" aria-labelledby="total-label" aria-live="polite">28 500 ₽</output></div>
+  <button class="primary" id="download">Скачать план в TXT <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228,144v64a12,12,0,0,1-12,12H40a12,12,0,0,1-12-12V144a12,12,0,0,1,24,0v52H204V144a12,12,0,0,1,24,0Zm-108.49,8.49a12,12,0,0,0,17,0l40-40a12,12,0,0,0-17-17L140,115V32a12,12,0,0,0-24,0v83L96.49,95.51a12,12,0,0,0-17,17Z"/></svg></button>
+</dialog>
+</body>
+</html>
